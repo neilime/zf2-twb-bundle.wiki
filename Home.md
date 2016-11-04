@@ -41,7 +41,7 @@ Name | Version
 [zendframework/zend-stdlib](https://github.com/zendframework/zend-stdlib) | 2.3.9
 [zendframework/zend-view](https://github.com/zendframework/zend-view) | 2.3.9
 
-# Pages
+# Documentation
 
 1. [Installation](https://github.com/neilime/zf2-twb-bundle/wiki/1.-Installation)
 2. [View Helpers](https://github.com/neilime/zf2-twb-bundle/wiki/2.-View-Helpers)
