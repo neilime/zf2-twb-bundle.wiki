@@ -22,3 +22,23 @@ NOTE : If you want to contribute don't hesitate, I'll review any PR.
 # Demonstration / example
 
 Render forms, buttons, alerts with TwbBundle : see it in action [on-line](http://neilime.github.io/zf2-twb-bundle/demo.html).
+
+# Requirements
+
+Name | Version
+-----|--------
+[php](https://secure.php.net/) | >=5.3.3
+[zendframework/zend-config](https://github.com/zendframework/zend-config) | 2.3.9
+[zendframework/zend-escaper](https://github.com/zendframework/zend-escaper) | 2.3.9
+[zendframework/zend-form](https://github.com/zendframework/zend-form) | 2.3.9
+[zendframework/zend-i18n](https://github.com/zendframework/zend-i18n) | 2.3.9
+[zendframework/zend-loader](https://github.com/zendframework/zend-loader) | 2.3.9
+[zendframework/zend-log](https://github.com/zendframework/zend-log) | 2.3.9
+[zendframework/zend-modulemanager](https://github.com/zendframework/zend-modulemanager) | 2.3.9
+[zendframework/zend-mvc](https://github.com/zendframework/zend-mvc) | 2.3.9
+[zendframework/zend-serializer](https://github.com/zendframework/zend-serializer) | 2.3.9
+[zendframework/zend-servicemanager](https://github.com/zendframework/zend-servicemanager) | 2.3.9
+[zendframework/zend-stdlib](https://github.com/zendframework/zend-stdlib) | 2.3.9
+[zendframework/zend-view](https://github.com/zendframework/zend-view) | 2.3.9
+
+# Pages
